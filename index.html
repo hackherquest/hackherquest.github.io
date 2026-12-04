@@ -1,133 +1,510 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="icon" type="image/x-icon" href="./pictures/logo.jpeg">
-        <title>Hack{h}erQuest</title>
-        <link href="./hackherquest.css" rel="stylesheet">
-        <script src="./hackherquest.js"></script>
-        <style>
-            body {
-                background: linear-gradient(135deg, #5a00d0, #ff0080);
-                background-size: cover;
-                min-height: 100vh;
-                height: 100%;
-                margin: 0;
-                display: flex;
-                flex-direction: column;
-                position: relative;
-            }
-            .white-page-content {
-                width: 90%;
-                max-width: 1200px;
-                margin: 0 auto;
-                box-sizing: border-box;
-            }
-            .black-button:hover {
-            background-color: #f885c2;
-            }
-        </style>
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Hack{h}erQuest 2027</title>
+
+    <link href="./neon_style.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: var(--surface);
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
 
 <body>
 
-    <div class="hero-spacer" style="height: 5vh;"></div>
+    <!-- NAVBAR -->
+    <nav>
+        <!-- <a href="./index.html" class="logo">Hack{h}erQuest</a> -->
+        <a href="./index.html" class="logo">
+            <img src="./pictures/cropped_hackherquest_w_on_b.png"
+                alt="Hack{h}erQuest Logo"
+                class="inline-logo"">
+        </a>
 
-    <div class="page-content white-page-content">
-        <div style="text-align: center;">
-            <img src="./pictures/hackherquest_b_on_w.png" alt="Logo" class="inline-logo">
-            <h2 style="color: black;">Women's Hacking Competition</h2>
-        </div>
-        <p class="black-text", style="font-weight: normal;">
-            Next February the 20th in 2027, we are organizing the 3rd edition of Hack{h}erQuest! 
-            As a cool hacker, you should totally join &#128526;. We have fun workshops to
-            enhance your skills and a Capture the Flag (CTF) competition in the afternoon
-            so that you can show everyone who is the true <s>Mr.</s> Ms. Robot. 
-            <br><br>
-            The event details are... <i>drumroll please</i>
-        </p>
-        <ul class="black-text">
-            <li class="black-text" style="font-weight: normal; line-height: normal;"><b>What:</b> A Capture The Flag (CTF) competition with workshops</li>
-            <li class="black-text" style="font-weight: normal; line-height: normal;"><b>When:</b> Saturday, 20th of February 2027</li>
-            <li class="black-text" style="font-weight: normal; line-height: normal;"><b>Where:</b> Radboud University, Nijmegen, The Netherlands</li>
-            <li class="black-text" style="font-weight: normal; line-height: normal;"><b>Who:</b> Students who identify as female (all backgrounds and skill levels)</li>
-            <li class="black-text" style="font-weight: normal; line-height: normal;"><b>Sign-ups</b> open on January 9th, 2027</li>
+        <ul class="navbar">
+            <li class="navbar-item"><a class="active" href="#home">Home</a></li>
+            <li class="navbar-item"><a href="#about">About</a></li>
+            <li class="navbar-item"><a href="#workshops">Workshops</a></li>
+            <li class="navbar-item"><a href="#howtoplay">CTF Time</a></li>
+            <li class="navbar-item"><a href="#signup">Sign Up</a></li>
+            <li class="navbar-item"><a href="#team">Our Team</a></li>
+            <li class="navbar-item"><a href="#contact">Contact and FAQ</a></li>
         </ul>
+    </nav>
 
-        <p class="black-text", style="font-weight: normal;">
-            <b>Please use the button below to register for the email list.</b> You will receive a notification by the end of December that you can register for 
-            HackherQuest. The same link can also be used to submit a workshop or CTF challenge idea. 🙂 
-            In case of the latter will get back to you about your workshop/challenge submission by end of November at the latest.
-        </p>
-        <!-- <button class="button black-button">Sign up for HackherQuest!</button> -->
-        <button class="button black-button" onclick='location.href="https://forms.gle/rRTged2suZ71TXVX6"''>Sign up for HackherQuest</button>
 
-        <br>
-        <div style="max-width: 600px; margin: 0 auto;">
-            <img
-                src="./pictures/group_photo_2026.jpg"
-                alt="Group photo 2026"
-                style="width: 100%; height: auto; display: block;"
-            />
+    <!-- HERO SECTION -->
+    <div class="hero" id="home">
+        <div class="hero-content">
+
+            <p class="subtitle">
+                <b>Hack{h}erQuest presents:</b>
+            </p>
+
+            <h1>
+                The Cryptic Case
+                <!-- A true lady leaves no puzzle unsolved! -->
+            </h1>
+
+            <p class="subtitle"><b>A Women's Cybersecurity CTF</b></p>
+
+            <p>
+                Something curious is afoot. Follow the evidence,
+                solve the puzzles, and uncover what lies beneath
+                the surface. Time to apply some creative thinking...
+                <br><br> 
+                <b>
+                    The sign-ups open on January 9th (2027). However, you can 
+                    sign up for the email list, in case we will send you a notification 
+                    when the sign ups have officially opened.
+                </b>
+            </p>
+
+            <div class="hero-buttons">
+                <button class="button" onclick="location.href='#workshops'">
+                    See the workshops (to be confirmed)
+                </button>
+
+                <button class="button" onclick="location.href='#signup'">
+                    Sign up for the email list
+                </button>
+            </div>
         </div>
-        <br>
-
-        <!-- workshops -->
-        <p class="black-text", style="font-weight: normal;">
-            <b>Workshops</b><br>
-            In the previous years we had workshops on amongst others cryptography, mobile security, 
-            and reversing. The workshops for next year will be published in December this year. 
-        </p>
-
-        <!-- CTF -->
-        <p class="black-text", style="font-weight: normal;">
-            <b>Capture The Flag</b><br>
-            We have a small CTF competition for smashing the stack & fun. In a CTF, the goal is to 
-            obtain the 'flag' by hacking into a vulnerable system. For example, in web challenges, you may need to exploit a website's reflection 
-            of user-supplied input to obtain the flag. Whereas in cryptography, you have to break the encryption to obtain the flag. 
-            <br><br>
-            The flag is a string of text that you submit to the competition platform to score points. It usually looks something
-            like this: FLAG{4N_ExaMplE_fl4G}
-        </p>
-
-        <!-- Networking -->
-        <p class="black-text", style="font-weight: normal;">
-            <b>Networking</b><br>
-            There will be opportunities throughout the day to meet fellow hacking-elite witches. Even though we know the computer screen  
-            to be comfortable, we highly recommend asking your peers about their day and whether they have any PHP-containing websites 
-            that were left unupdated recently.
-        </p>
-
-        <!-- FAQ -->
-        <p class="black-text", style="font-weight: normal;">
-            <b>FAQ</b><br>
-            <i>Can I sign up for only the workshops or only the CTF?</i><br>
-            Yes you aboslutely can! Preference is given to female students who sign up for the entire day.
-            <br><br>
-            <i>I identify as a woman, but I am not a student. Can I still sign up?</i><br>
-                Definitely, we do not have a strict cut-off. In the previous events we accepted participants from high schoolers 
-                to women looking for a career change. While most participants are college and university students, we welcome 
-                participants of all ages. Preference is given to female students, so keep in mind that most participants 
-                will be roughly between the age of 18-25.
-            <br><br>
-            <i>Lunch?</i><br>
-                We will try to arrange lunch, but no promises. We accommodate allergies. However, in cases of extreme allergies that 
-                can result in emergency situations, we request that you pack your own lunch. 
-            <br><br>
-            <i>Language?</i><br>
-                The main language throughout the day will be English. There will be Dutch-speaking volunteers available to help
-                translate when necessary.
-            <br><br>
-            <i>I have another question.</i><br>
-                Please email us: hackherquest "at" gmail "dot" com
-            <br><br>
-        </p>
+    </div>
 
 
-        <p class="black-text" style="text-align: center;">
-            © 2026 Hack{h}erQuest
-        </p>
+    <!-- ABOUT SECTION -->
+    <div class="page-content" id="about">
+        <div class="content-wrapper">
 
+            <h2 class="section-title">
+                Time to break the Enigma
+            </h2>
+
+            <h3>
+                Our mission
+            </h3>
+
+            <p class="black-text">
+                Welcome to Hack{h}erQuest: The Cryptic Case. A Capture The Flag
+                competition designed to bring women together to
+                explore cybersecurity, learn from each other,
+                and build confidence in their skills.
+            </p>
+
+            <p class="black-text">
+                Our goal is to create a welcoming environment where
+                everyone can experiment, solve challenges, and
+                and show what they're capable of. 
+            </p>
+
+            <div class="info-container">
+
+                <div class="info-box">
+                    <h3>Curiosity first</h3>
+                    <p>
+                        Bring your questions, your hunches, and
+                        your willingness to experiment.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Stronger together</h3>
+                    <p>
+                        Share discoveries, compare thoughts, and
+                        support each other along the way.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Make your mark</h3>
+                    <p>
+                        Learn practical security skills and
+                        discover what you are capable of.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SPONSORS -->
+    <div class="sponsor-banner" style="background-color: aliceblue;" id="sponsors">
+        <p class="sponsor-title">OUR SPONSORS & PARTNERS</p>
+
+        <div class="sponsor-slider">
+            <div class="sponsor-track">
+                <img src="./pictures/sponsor.png" alt="Sponsor 1">
+                <img src="./pictures/sponsor.svg" alt="Sponsor 2">
+                <img src="./pictures/sponsor.png" alt="Sponsor 3">
+                <img src="./pictures/sponsor.png" alt="Sponsor 4">
+            </div>
+        </div>
+    </div>
+
+    <!-- WORKSHOPS SECTION -->
+    <div class="page-content light-content" id="workshops">
+        <div class="content-wrapper">
+            <h2 class="section-title">
+                <b>Workshops</b> 
+            </h2>
+            <h3>
+                <!-- Choose your trail of evidence -->
+                The workshops are still to be confirmed. The workshops 
+                will be fully set-in-stone on the day the sign-ups open (January 9th, 2027).
+            </h3>
+
+            <p class="black-text">
+                Every path teaches a new skill. Choose wisely.
+            </p>
+    
+            <div class="workshop-list" id="workshops">
+
+                <div class="workshop-card">
+                    <!-- <img src="./pictures/crypto-workshop.jpg"
+                        alt="Hash cracking workshop"
+                        class="workshop-image"> -->
+
+                    <div class="workshop-details">
+                        <p class="case-number">CASE FILE 01</p>
+                        <h3>Hash Cracking</h3>
+
+                        <p class="workshop-description">
+                            Letters out of place and messages in disguise.
+                            Crack hashes and uncover the secrets hidden in coded messages.
+                        </p>
+
+                        <div class="presenter">
+                            <img src="./pictures/detective_icon.svg"
+                                alt=""
+                                class="presenter-image">
+
+                            <div>
+                                <h4>Anonymous</h4>
+                                <p>
+                                    A short introduction to the presenter,
+                                    their background and experience in cybersecurity.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workshop-card">
+                    <!-- <img src="./pictures/web-workshop.jpg"
+                        alt="Web security workshop"
+                        class="workshop-image"> -->
+
+                    <div class="workshop-details">
+                        <p class="case-number">CASE FILE 02</p>
+                        <h3>Web Security</h3>
+
+                        <p class="workshop-description">
+                            In this workshop we'll learn the basics of Client-Side Web through explanations & challenges. Starting with some browser knowledge 
+                            & the bots you'll see in CTF, then going into the classic Cross-Site Scripting (XSS) attack, followed by deeper concepts of Content 
+                            Security Policy and sanitization bypasses, and finally leaking data without JavaScript in all kinds of ways (XS-Leaks)
+                        </p>
+
+                        <div class="presenter">
+                            <img src="./pictures/jw.png"
+                                alt="Workshop presenter"
+                                class="presenter-image" style="border: none;">
+                            <div>
+                                <h4>Jorian</h4>
+                                <p class="black-text">
+                                    I'm Jorian, a Security Researcher at Aikido Security. I play a ton of Capture The Flag (CTF), 
+                                    mostly web, to hone my hacker skills and participated in ECSC with TeamNL for the last 4 years!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workshop-card">
+                    <!-- <img src="./pictures/llm-jailbreaking-workshop.jpg"
+                        alt="Hash cracking workshop"
+                        class="workshop-image"> -->
+
+                    <div class="workshop-details">
+                        <p class="case-number">CASE FILE 03</p>
+                        <h3>LLM Jailbreaking</h3>
+
+                        <p class="workshop-description">
+                            AI goes brrrrr
+                        </p>
+
+                        <div class="presenter">
+                            <img src="./pictures/detective_icon.svg"
+                                alt=""
+                                class="presenter-image">
+
+                            <div>
+                                <h4>Anonymous</h4>
+                                <p>
+                                    A short introduction to the presenter,
+                                    their background and experience in cybersecurity.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- HOW TO PLAY SECTION -->
+    <div class="page-content" id="howtoplay">
+        <div class="content-wrapper">
+
+            <h2 class="section-title">
+                <b>CTF Time</b> 
+            </h2>
+
+            <h3>
+                That reminds me of a puzzle...
+            </h3>
+
+            <p class="black-text">
+                In a Capture The Flag (CTF) competition, the goal is to obtain the 'flag' by hacking into a vulnerable system.
+                For example in web challenges, you have to break into a website to obtain the flag. Whereas in cryptography, 
+                you have to break the encryption to obtain the flag. 
+                <br><br>
+                The flag is a string of text that you submit to the competition platform to score points. It usually looks something
+                like this: <b>FLAG{4N_ExaMplE_fl4G}</b>
+            </p>
+            
+
+            <p class="black-text">
+                Sign up for HackherQuest to embark on an epic journey! Meet new friends and solve mysteries together.
+                The CTF is designed for all skill levels, so even beginner detectives can show up!
+            </p>
+
+            <div class="info-container">
+
+                <div class="info-box">
+                    <h3>01. Sign up for HackherQuest</h3>
+                    <p>
+                        Register individually or gather a team
+                        of fellow curious minds.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>02. Join a workshop</h3>
+                    <p>
+                        Enroll in a workshop. Every workshop teaches you a new skill.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>03. Find the flags</h3>
+                    <p>
+                        Solve the mysteries in the CTF and submit the found flag
+                        to earn points.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>04. Share the glory</h3>
+                    <p>
+                        Celebrate discoveries and help others learn. Connect with your peers.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SIGN UP SECTION -->
+    <div class="page-content contact-content" id="signup">
+        <div class="content-wrapper">
+
+            <h2 class="section-title">
+                Ready to solve the mystery?
+            </h2>
+
+            <p style="font-size: 22px;">
+                The sign-ups open on January 9th (2027). However, you can 
+                sign up for the email list, in case we will send you a notification 
+                when the sign ups have officially opened.
+                <!-- Creativity and ingenuity are the key to success. 
+                Every puzzle has an answer!  -->
+            </p>
+
+            <button class="button"
+                onclick='location.href="https://forms.gle/rRTged2suZ71TXVX6"'>
+                Sign up for the email list of HackherQuest
+            </button>
+
+        </div>
+    </div>
+
+    <div class="page-content light-content" id="team">
+        <div class="content-wrapper">
+            <h2 class="section-title">
+                Our Team
+            </h2>
+            <h3>The Board</h3>
+
+            <p class="black-text">
+                We are a team of 5 women who are passionate about technology and want to inspire
+                fellow girls to pursue a career in Cyber Security. Our mission is to create a 
+                safe space for women to become more knowledgeable in the field of Cyber Security.
+            </p>
+
+            
+            <div class="agent-grid">
+                <div class="agent-card">
+                    <!-- <img src="./pictures/novi.jpg" alt="Novi" class="agent-image"> -->
+                    <p class="agent-number">AGENT 208</p>
+                    <h3>Novi</h3>
+                    <p><b>Status:</b> Already Reported</p>
+                    <p>Founder of Hack{h}erQuest.</p>
+                </div>
+
+                <div class="agent-card">
+                    <!-- <img src="./pictures/aliza.jpg" alt="Aliza" class="agent-image"> -->
+                    <p class="agent-number">AGENT 401</p>
+                    <h3>Aliza</h3>
+                    <p><b>Status:</b> Unauthorized</p>
+                    <p>Mathematician magician.</p>
+                </div>
+
+                <div class="agent-card">
+                    <!-- <img src="./pictures/bezayite.jpg" alt="Bezayite" class="agent-image"> -->
+                    <p class="agent-number">AGENT 503</p>
+                    <h3>Bezayite</h3>
+                    <p><b>Status:</b> Unavailable</p>
+                    <p>Breaker of codes.</p>
+                </div>
+                <br>
+                <div class="agent-card">
+                    <!-- <img src="./pictures/lisanne.jpg" alt="Lisanne" class="agent-image"> -->
+                    <p class="agent-number">AGENT 418</p>
+                    <h3>Lisanne</h3>
+                    <p><b>Status:</b> I'm a Teapot</p>
+                    <p>Eats cheese sandwhiches for lunch.</p>
+                </div>
+
+                <div class="agent-card">
+                    <!-- <img src="./pictures/anonymous.jpg" alt="Anonymous" class="agent-image"> -->
+                    <p class="agent-number">AGENT 404</p>
+                    <h3>Identity Classified</h3>
+                    <p><b>Status:</b> Not Found</p>
+                    <p>Some secrets are better left undiscovered...</p>
+                </div>
+
+            </div>
+            <h3>Volunteers</h3>
+                <p class="black-text">
+                    We would like to thank the following volunteers for their efforts:
+                    <ul>
+                        <li><b>Neo:</b> For creating the Reversing and Web CTF challenges.</li>
+                        <li><b>Morpheus:</b> For providing the CTF platform.</li>
+                        <li><b>Cypher:</b> For providing the Cryptography challenges.</li>
+                        <li><b>Apoc:</b> For helping out during the day.</li>
+                        <br>
+                        <li><b>Nebuchadnezzar ("<a href="https://studsec.nl/">StudSec</a>")</b> For their support when building Hack{h}erQuest 2 years ago.</li>
+                    </ul>
+
+                </p>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="page-content" id="contact">
+        <div class="content-wrapper">
+
+            <h2 class="section-title">
+                Contact Us
+            </h2>
+
+            <p class="black-text">
+                If you have any questions about the event, you are welcome to email us at: <b>hackherquest "at" gmail "dot" com</b>
+            </p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/company/hackherquest/" style="color:white; text-decoration:none;">
+                    <img src="./pictures/linkedin.png" alt="LinkedIn">
+                    <p class="black-text">HackherQuest LinkedIn</p>
+                </a>
+                <a href="https://www.instagram.com/hackherquest/" style="color:white; text-decoration:none;">
+                    <img src="./pictures/instagram2.png" alt="Instagram">
+                    <p class="black-text">HackherQuest Instagram</p>
+                </a>
+            </div>
+
+            <h3>
+                FAQ
+            </h3>
+                <p class="black-text">
+                    <b>Can I sign up for only the workshops or only the CTF?</b><br>
+                    Yes, but preference is given to female students who sign up for the entire day.
+                    <br><br>
+                    <b>I identify as a woman, but I am not a student. Can I still sign up?</b><br>
+                    Yes, we do not have a strict cut-off. In the previous events we accepted participants from 
+                    high schoolers to women looking for a career change. Preference is given to female students, so keep in mind 
+                    that most participants will be roughly between the age of 18-25.
+                    <br><br>
+                    <b>Lunch?</b><br>
+                    We will try to arrange lunch, but no promises. In cases of deadly allergies that can result in emergency 
+                    situations we request that you bring your own lunch.
+                    <br><br>
+                    <b>Language?</b>
+                    The main language throughout the day will be English. There will be Dutch-speaking volunteers available 
+                    to help translate when necessary.
+                    <br><br>
+                    <b>I have another question.</b>
+                    Please email us at the aforementioned email address.
+                </p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Hack{h}erQuest, The Cryptic Case ♥</p>
+        <p>Created with a lot of love from a passionate team.</p>
+    </footer>
+
+
+    <script>
+        const sections = document.querySelectorAll(
+            '#home, #about, #workshops, #howtoplay, #signup, #team'
+        );
+
+        const navLinks = document.querySelectorAll('.navbar-item a');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+
+                        if (link.getAttribute('href') === '#' + entry.target.id) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, {
+            rootMargin: '-30% 0px -60% 0px'
+        });
+
+        sections.forEach(section => observer.observe(section));
+    </script>
 </body>
 </html>
